@@ -1,0 +1,69 @@
+# ── Rust / Cargo ──────────────────────────────────────────────
+target/
+**/*.rs.bk
+Cargo.lock
+
+# ── Solana build artifacts ────────────────────────────────────
+*.so
+*.d
+deploy/
+
+# ── C build artifacts ─────────────────────────────────────────
+*.o
+*.a
+*.out
+c_src/*.o
+
+# ── VerifierKey / test output files ───────────────────────────
+*.bin
+test_vk.bin
+
+# ── Environment & secrets ─────────────────────────────────────
+.env
+.env.*
+*.pem
+*.key
+keypair.json
+id.json
+
+# ── Editor: VS Code / Cursor ──────────────────────────────────
+.vscode/
+*.code-workspace
+
+# ── Editor: JetBrains (CLion, RustRover) ─────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ── Editor: Vim / Neovim ──────────────────────────────────────
+*.swp
+*.swo
+*~
+.netrwhist
+Session.vim
+
+# ── macOS ─────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.AppleDouble
+.LSOverride
+Icon
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# ── macOS: Finder sidebar tags ────────────────────────────────
+*.icloud
+
+# ── Logs & temp ───────────────────────────────────────────────
+*.log
+*.tmp
+*.temp

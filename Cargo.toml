@@ -1,0 +1,26 @@
+[workspace]
+members = [
+    ".",
+    "test-circuit",
+]
+resolver = "2"
+
+[package]
+name    = "halo2-solana-verifier"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+solana-program = { version = "1.18" }
+
+[build-dependencies]
+cc = "1.0"
+
+[profile.release]
+opt-level     = 3
+lto           = "fat"
+codegen-units = 1
+overflow-checks = false

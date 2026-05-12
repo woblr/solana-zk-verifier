@@ -1,0 +1,21 @@
+[package]
+name    = "test-circuit"
+version = "0.1.0"
+edition = "2021"
+
+# This crate is host-only (x86_64 tests) — never compiled for SBF.
+# It generates real Halo2-PSE proofs and validates them against our
+# on-chain verifier logic (halo2-solana-verifier).
+
+[[bin]]
+name = "gen_and_verify"
+path = "src/main.rs"
+
+[dependencies]
+# PSE Halo2 (brings its own compatible halo2curves internally)
+halo2_proofs = { git = "https://github.com/privacy-scaling-explorations/halo2", branch = "main" }
+# Our on-chain verifier — used off-chain to validate serialization
+halo2-solana-verifier = { path = ".." }
+
+rand      = "0.8"
+rand_core = "0.6"
